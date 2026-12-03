@@ -28,7 +28,7 @@
                     <allowInsecureRegistries>false</allowInsecureRegistries>
                     <from>
                         <image>
-                            registry.gitlab.com/chromaway/postchain-chromia/chromaway/chromia-subnode:3.40.8@sha256:f1a5ae8e30c338f484a5284f786aa636b73db7d85e94ac86ebf8b2985ec2c583
+                            registry.gitlab.com/chromaway/postchain-chromia/chromaway/chromia-subnode:3.40.9@sha256:4fe646b4da7906f34864919fb003e0451f3d1e2ec1af7d003ba11ad7ce4980f7
                         </image>
                     </from>
                     <container>
